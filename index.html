@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADM</title>
+<meta name="description" content="ADM es una aplicación personal para llevar las finanzas y la lectura.">
+<style>
+:root{color-scheme:light dark;--bg:#eef1f7;--card:#fff;--t0:#111726;--t1:#55607a;--line:#d9dfea;--acc:#2f6bff}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0c12;--card:#161a24;--t0:#f4f6fb;--t1:#aeb6c7;--line:#262c3a;--acc:#6ea8ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t0);font:16px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;padding:40px 16px}
+main{max-width:720px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px}
+h1{font-size:28px;line-height:1.25;margin:0 0 8px}h2{font-size:19px;margin:32px 0 8px}
+p,ul{margin:0 0 12px}ul{padding-left:20px}li{margin-bottom:6px}.sub,footer{color:var(--t1)}
+a{color:var(--acc)}footer{border-top:1px solid var(--line);margin-top:32px;padding-top:16px;font-size:14px}
+@media (max-width:600px){body{padding:16px 12px}main{padding:22px 18px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<main>
+<h1>ADM</h1>
+<p class="sub">Una aplicación personal para llevar las finanzas y la lectura.</p>
+
+<h2>Qué hace</h2>
+<ul>
+<li><b>Finanzas:</b> cuentas, movimientos, presupuestos, metas y deudas en un solo lugar.</li>
+<li><b>Lectura:</b> los libros que lees, cuánto avanzas cada día y cuándo los terminas.</li>
+</ul>
+<p>Funciona en Windows y Android. Es un proyecto de uso personal: no se vende ni se distribuye en tiendas de aplicaciones.</p>
+
+<h2>Por qué se conecta con Google Libros</h2>
+<p>La conexión es opcional. Si el usuario la activa, ADM <b>lee</b> su biblioteca de Google Libros para mostrar en el panel de Lectura:</p>
+<ul>
+<li>los libros de sus estantes y los que compró;</li>
+<li>el día y la página de sus subrayados y marcadores, para calcular su avance.</li>
+</ul>
+<p>ADM no cambia, agrega ni borra nada en la cuenta de Google. La conexión se puede quitar en cualquier momento desde Lectura › Conexiones.</p>
+
+<footer><a href="privacidad.html">Política de privacidad</a></footer>
+</main>
+</body>
+</html>
